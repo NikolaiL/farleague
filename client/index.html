@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&f[]=satoshi@400,500,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Farcaster Mini App embed meta -->
+    <meta property="fc:frame" content="vNext" />
+    <meta property="og:title" content="FarLeague — Daily Social Tap Game" />
+    <meta property="og:description" content="Tap circles faster than your followers. 30 seconds. One daily game. Who rules your network?" />
+    <meta property="og:type" content="website" />
+
+    <title>FarLeague</title>
+
+    <style>
+      /* Prevent flash of unstyled content */
+      html, body { background-color: hsl(240, 30%, 4%); }
+      #root { min-height: 100dvh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
